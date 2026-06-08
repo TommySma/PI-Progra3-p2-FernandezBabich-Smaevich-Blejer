@@ -1,24 +1,15 @@
-import logo from './logo.svg';
-import './App.css';
+import Login from "./Screens/Login/Login";
+import Register from "./Screens/Register/Register";
+import Profile from "./Screens/Profile/Profile";
+import CrearPosteo from "./Screens/CrearPosteo/CrearPosteo";
+import ComentarPosteo from "./Screens/ComentarPosteo/ComentarPosteo"
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <React.Fragment>
+      <Login/>
+      <Register/>
+    </React.Fragment>
   );
 }
 
